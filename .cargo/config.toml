@@ -1,0 +1,8 @@
+[build]
+target = "thumbv8m.main-none-eabihf"
+
+[target."thumbv8m.main-none-eabihf"]
+runner = ["cmd", "/C", ".cargo\\flash.cmd"]
+rustflags = [
+    "-C", "link-arg=-Tlink.x",
+]

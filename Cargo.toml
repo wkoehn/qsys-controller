@@ -1,0 +1,18 @@
+[package]
+name = "qsys-controller"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cortex-m-rt = "0.7.7"
+embassy-executor = { version = "0.10.0", features = ["platform-cortex-m", "executor-thread"] }
+embassy-rp = { version = "0.10.0", features = [
+    "rp235xa",
+    "critical-section-impl",
+    "time-driver",
+] }
+embassy-time = "0.5.2"
+embassy-usb = "0.6.0"
+rp-usb-reset = "0.0.2"
+smart-leds = "0.4.0"
+static_cell = "2.1.1"
