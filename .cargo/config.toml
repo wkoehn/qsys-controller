@@ -1,8 +1,12 @@
 [build]
 target = "thumbv8m.main-none-eabihf"
 
+[env]
+DEFMT_LOG = "warn,qsys_controller=info"
+
 [target."thumbv8m.main-none-eabihf"]
 runner = ["cmd", "/C", ".cargo\\flash.cmd"]
 rustflags = [
     "-C", "link-arg=-Tlink.x",
+    "-C", "link-arg=-Tdefmt.x",
 ]

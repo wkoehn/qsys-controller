@@ -5,14 +5,22 @@ edition = "2024"
 
 [dependencies]
 cortex-m-rt = "0.7.7"
+defmt = { version = "1.2", features = ["encoding-rzcobs"] }
+defmt-serial = "0.14"
 embassy-executor = { version = "0.10.0", features = ["platform-cortex-m", "executor-thread"] }
+embassy-futures = "0.1.2"
+embassy-net = { version = "0.9.1", features = ["defmt", "dhcpv4-hostname", "auto-icmp-echo-reply", "tcp"] }
+embassy-net-wiznet = "0.3.0"
 embassy-rp = { version = "0.10.0", features = [
     "rp235xa",
     "critical-section-impl",
     "time-driver",
 ] }
-embassy-time = "0.5.2"
+embassy-sync = "0.8"
+embassy-time = { version = "0.5.2", features = ["defmt-timestamp-uptime-ms"] }
 embassy-usb = "0.6.0"
+embedded-hal-bus = { version = "0.3.0", features = ["async"] }
+heapless = "0.9"
 rp-usb-reset = "0.0.2"
 smart-leds = "0.4.0"
 static_cell = "2.1.1"
