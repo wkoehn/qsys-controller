@@ -4,6 +4,32 @@ Rust and Embassy firmware for the [Waveshare RP2350-POE-ETH](https://docs.wavesh
 The first network milestone is a DHCPv4 lease and a successful ping.
 The firmware does not yet connect to a Q-SYS Core.
 
+See the [display and encoder wiring plan](docs/wiring.md) for physical pad
+numbers, connector orientation and the encoder filter. The LCD test runs
+at boot. The encoder pins are still reserved.
+
+## LCD bring-up
+
+With power disconnected, check the [eight LCD leads](docs/wiring.md#lcd--eight-wires),
+especially VCC on pad 28 (3V3 OUT) and GND on pad 13. Connect USB and run
+`cargo run`. The test works with Ethernet unplugged.
+
+The simulated volume rises from 0% to 100% with sound on, then falls
+to 0% while muted. It repeats without reading the encoder or sending any
+audio commands. Backlight duty stays at 70% so changes in brightness are
+easy to spot. See `STEADY_BRIGHTNESS` and `TARGET_FPS` in
+[display.rs](src/display.rs).
+
+![Cry room volume demo at the target cadence](docs/cry-room.gif)
+
+Each sweep targets 100 one-point updates in four seconds. The USB log
+reports the elapsed time and average update rate after each sweep. This
+includes rendering, transfer and pacing, excluding the pauses and full
+redraws at the ends. Compare `cargo run` with `cargo run --release` if
+the rate falls below 25 fps. SPI1 is write-only, so verify the image on
+the LCD as well. If the backlight is on but the image is missing, check
+CLK, DIN, CS, DC and RST.
+
 ## Bench test on Windows
 
 Install picotool and the [serial decoder](#serial-monitor-on-windows) first.
@@ -14,7 +40,7 @@ Install picotool and the [serial decoder](#serial-monitor-on-windows) first.
    if the current firmware lacks the USB reset interface.
 2. `defmt-print` opens in the same terminal. The LED should turn amber. Look for
    `System boot`, the W6300 MAC address and `Ethernet link down`. The log
-   stays quiet until something changes.
+   also reports the LCD demo and its update rate throughout the test.
 3. Connect Ethernet to a network with DHCP. The LED blinks blue while waiting
    for a lease, then turns green. A quick lease may skip the visible blink.
    The DHCP hostname is `qsys-controller`.
@@ -96,13 +122,22 @@ board restarts, run `.\monitor.cmd COM4 $elf` to decode that build's messages.
 - `src/usb.rs` queues `defmt` frames, sends them over CDC serial and preserves the
   picotool reset interface.
 - `src/status.rs` shows network state on the onboard WS2812.
+- `src/ui.rs` renders the volume dial, room name and speaker status with
+  `embedded-graphics` and the [Poppins font](docs/OFL-Poppins.txt) from
+  `incised-text`. The static RGB565 framebuffer holds 134,400 bytes.
+- `src/display.rs` initializes the ST7789V2 and drives the demo over SPI1
+  using DMA. At each change of mute state it sends the whole frame.
+  Each one-point step updates only the 120 × 56 readout and a 36 × 36
+  window around the moving end of the dial.
 
 | Peripheral | GPIO | Resources |
 | --- | --- | --- |
 | W6300 | 16 MISO, 17 CS, 18 SCK, 19 MOSI, 20 reset, 21 interrupt | SPI0, DMA 1 and 2 |
 | WS2812 | 25 | PIO0 SM0, DMA 0 |
+| LCD | 6 BL, 7 RST, 8 DC, 9 CS, 10 CLK, 11 DIN | SPI1, DMA 3, PWM3 A |
 
-SPI1 remains free for the display. The firmware derives a locally administered
+The [wiring plan](docs/wiring.md) reserves GP13-GP15 for the encoder.
+The firmware derives a locally administered
 MAC from the RP2350 chip ID and uses a fresh hardware random seed for the
 network stack at boot.
 

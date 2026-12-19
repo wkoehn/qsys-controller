@@ -19,8 +19,11 @@ embassy-rp = { version = "0.10.0", features = [
 embassy-sync = "0.8"
 embassy-time = { version = "0.5.2", features = ["defmt-timestamp-uptime-ms"] }
 embassy-usb = "0.6.0"
+embedded-graphics = "0.8.2"
 embedded-hal-bus = { version = "0.3.0", features = ["async"] }
 heapless = "0.9"
+incised-text = { version = "0.2.1", default-features = false }
+micromath = "2.2"
 rp-usb-reset = "0.0.2"
 smart-leds = "0.4.0"
 static_cell = "2.1.1"

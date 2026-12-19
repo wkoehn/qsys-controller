@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 916" width="1240" height="916" role="img" aria-labelledby="title desc">
+<title id="title">Front panel wiring | RP2350-POE-ETH</title>
+<desc id="desc">Rear header pad numbers, LCD P2, Bourns encoder solder-side terminals and a filter for each quadrature signal. These are planned assignments.</desc>
+<style>text {font-family: Segoe UI,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1240" height="916" rx="0" fill="#fff"/>
+<text x="30" y="42" font-size="31" font-weight="700" fill="#142f43" text-anchor="start">Front panel wiring</text>
+<text x="1210" y="39" font-size="16" font-weight="700" fill="#536a7a" text-anchor="end">Q-SYS CONTROLLER    /    PLANNED CONNECTIONS</text>
+<path d="M30 62H1210" fill="none" stroke="#142f43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="100" font-size="24" font-weight="700" fill="#142f43" text-anchor="start">RP2350-POE-ETH</text>
+<text x="30" y="128" font-size="18" font-weight="400" fill="#536a7a" text-anchor="start">Rear view · SWD pads facing you · USB-C up</text>
+<rect x="221" y="174" width="172" height="625" rx="12" fill="#183e59"/>
+<rect x="264" y="157" width="86" height="29" rx="4" fill="#e9eff2"/>
+<text x="307" y="177" font-size="15" font-weight="700" fill="#142f43" text-anchor="middle">USB-C</text>
+<circle cx="235" cy="205" r="8" fill="#7394a9"/>
+<text x="261" y="211" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">32</text>
+<text x="207" y="211" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">VBUS</text>
+<circle cx="379" cy="205" r="8" fill="#7394a9"/>
+<text x="353" y="211" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">1</text>
+<text x="406" y="211" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP0</text>
+<circle cx="235" cy="238" r="8" fill="#7394a9"/>
+<text x="261" y="244" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">31</text>
+<text x="207" y="244" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">VSYS</text>
+<circle cx="379" cy="238" r="8" fill="#7394a9"/>
+<text x="353" y="244" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">2</text>
+<text x="406" y="244" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP1</text>
+<circle cx="235" cy="271" r="8" fill="#7394a9"/>
+<text x="261" y="277" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">30</text>
+<text x="207" y="277" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">GND</text>
+<circle cx="379" cy="271" r="8" fill="#7394a9"/>
+<text x="353" y="277" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">3</text>
+<text x="406" y="277" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GND</text>
+<circle cx="235" cy="304" r="8" fill="#7394a9"/>
+<text x="261" y="310" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">29</text>
+<text x="207" y="310" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">3V3 EN</text>
+<circle cx="379" cy="304" r="8" fill="#7394a9"/>
+<text x="353" y="310" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">4</text>
+<text x="406" y="310" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP2</text>
+<rect x="24" y="323" width="191" height="29" rx="5" fill="#fce8eb"/>
+<circle cx="235" cy="337" r="8" fill="#ffd989"/>
+<text x="261" y="343" font-size="17" font-weight="600" fill="white" text-anchor="middle">28</text>
+<text x="207" y="343" font-size="17" font-weight="700" fill="#ab2340" text-anchor="end">3V3 OUT</text>
+<text x="32" y="343" font-size="17" font-weight="700" fill="#ab2340" text-anchor="start">VCC</text>
+<circle cx="379" cy="337" r="8" fill="#7394a9"/>
+<text x="353" y="343" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">5</text>
+<text x="406" y="343" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP3</text>
+<circle cx="235" cy="370" r="8" fill="#7394a9"/>
+<text x="261" y="376" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">27</text>
+<text x="207" y="376" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">ADC VREF</text>
+<circle cx="379" cy="370" r="8" fill="#7394a9"/>
+<text x="353" y="376" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">6</text>
+<text x="406" y="376" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP4</text>
+<circle cx="235" cy="403" r="8" fill="#7394a9"/>
+<text x="261" y="409" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">26</text>
+<text x="207" y="409" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">GP28</text>
+<circle cx="379" cy="403" r="8" fill="#7394a9"/>
+<text x="353" y="409" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">7</text>
+<text x="406" y="409" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP5</text>
+<circle cx="235" cy="436" r="8" fill="#7394a9"/>
+<text x="261" y="442" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">25</text>
+<text x="207" y="442" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">AGND</text>
+<circle cx="379" cy="436" r="8" fill="#7394a9"/>
+<text x="353" y="442" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">8</text>
+<text x="406" y="442" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GND</text>
+<circle cx="235" cy="469" r="8" fill="#7394a9"/>
+<text x="261" y="475" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">24</text>
+<text x="207" y="475" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">GP27</text>
+<rect x="399" y="455" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="469" r="8" fill="#ffd989"/>
+<text x="353" y="475" font-size="17" font-weight="600" fill="white" text-anchor="middle">9</text>
+<text x="406" y="475" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GP6</text>
+<text x="582" y="475" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">BL</text>
+<circle cx="235" cy="502" r="8" fill="#7394a9"/>
+<text x="261" y="508" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">23</text>
+<text x="207" y="508" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">GP26</text>
+<rect x="399" y="488" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="502" r="8" fill="#ffd989"/>
+<text x="353" y="508" font-size="17" font-weight="600" fill="white" text-anchor="middle">10</text>
+<text x="406" y="508" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GP7</text>
+<text x="582" y="508" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">RST</text>
+<circle cx="235" cy="535" r="8" fill="#7394a9"/>
+<text x="261" y="541" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">22</text>
+<text x="207" y="541" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">RUN</text>
+<rect x="399" y="521" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="535" r="8" fill="#ffd989"/>
+<text x="353" y="541" font-size="17" font-weight="600" fill="white" text-anchor="middle">11</text>
+<text x="406" y="541" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GP8</text>
+<text x="582" y="541" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">DC</text>
+<circle cx="235" cy="568" r="8" fill="#7394a9"/>
+<text x="261" y="574" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">21</text>
+<text x="207" y="574" font-size="17" font-weight="400" fill="#536a7a" text-anchor="end">GP22</text>
+<rect x="399" y="554" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="568" r="8" fill="#ffd989"/>
+<text x="353" y="574" font-size="17" font-weight="600" fill="white" text-anchor="middle">12</text>
+<text x="406" y="574" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GP9</text>
+<text x="582" y="574" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">CS</text>
+<rect x="24" y="587" width="191" height="29" rx="5" fill="#fff0e1"/>
+<circle cx="235" cy="601" r="8" fill="#ffd989"/>
+<text x="261" y="607" font-size="17" font-weight="600" fill="white" text-anchor="middle">20</text>
+<text x="207" y="607" font-size="17" font-weight="700" fill="#924400" text-anchor="end">GND</text>
+<text x="32" y="607" font-size="17" font-weight="700" fill="#924400" text-anchor="start">C + 2</text>
+<rect x="399" y="587" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="601" r="8" fill="#ffd989"/>
+<text x="353" y="607" font-size="17" font-weight="600" fill="white" text-anchor="middle">13</text>
+<text x="406" y="607" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GND</text>
+<text x="582" y="607" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">GND</text>
+<rect x="24" y="620" width="191" height="29" rx="5" fill="#fff0e1"/>
+<circle cx="235" cy="634" r="8" fill="#ffd989"/>
+<text x="261" y="640" font-size="17" font-weight="600" fill="white" text-anchor="middle">19</text>
+<text x="207" y="640" font-size="17" font-weight="700" fill="#924400" text-anchor="end">GP15</text>
+<text x="32" y="640" font-size="17" font-weight="700" fill="#924400" text-anchor="start">B</text>
+<rect x="399" y="620" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="634" r="8" fill="#ffd989"/>
+<text x="353" y="640" font-size="17" font-weight="600" fill="white" text-anchor="middle">14</text>
+<text x="406" y="640" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GP10</text>
+<text x="582" y="640" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">CLK</text>
+<rect x="24" y="653" width="191" height="29" rx="5" fill="#fff0e1"/>
+<circle cx="235" cy="667" r="8" fill="#ffd989"/>
+<text x="261" y="673" font-size="17" font-weight="600" fill="white" text-anchor="middle">18</text>
+<text x="207" y="673" font-size="17" font-weight="700" fill="#924400" text-anchor="end">GP14</text>
+<text x="32" y="673" font-size="17" font-weight="700" fill="#924400" text-anchor="start">A</text>
+<rect x="399" y="653" width="191" height="29" rx="5" fill="#e1f4ef"/>
+<circle cx="379" cy="667" r="8" fill="#ffd989"/>
+<text x="353" y="673" font-size="17" font-weight="600" fill="white" text-anchor="middle">15</text>
+<text x="406" y="673" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GP11</text>
+<text x="582" y="673" font-size="17" font-weight="700" fill="#006b64" text-anchor="end">DIN</text>
+<rect x="24" y="686" width="191" height="29" rx="5" fill="#fff0e1"/>
+<circle cx="235" cy="700" r="8" fill="#ffd989"/>
+<text x="261" y="706" font-size="17" font-weight="600" fill="white" text-anchor="middle">17</text>
+<text x="207" y="706" font-size="17" font-weight="700" fill="#924400" text-anchor="end">GP13</text>
+<text x="32" y="706" font-size="17" font-weight="700" fill="#924400" text-anchor="start">SW 1</text>
+<circle cx="379" cy="700" r="8" fill="#7394a9"/>
+<text x="353" y="706" font-size="17" font-weight="600" fill="#c3d7e1" text-anchor="middle">16</text>
+<text x="406" y="706" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP12</text>
+<rect x="242" y="729" width="130" height="79" rx="5" fill="#d9e2e7"/>
+<text x="307" y="775" font-size="19" font-weight="700" fill="#142f43" text-anchor="middle">RJ45</text>
+<text x="30" y="851" font-size="18" font-weight="600" fill="#142f43" text-anchor="start">Numbers inside the board are header pads.</text>
+<text x="30" y="880" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">GP labels identify firmware pins. Diagram is not to scale.</text>
+<path d="M610 88V886" fill="none" stroke="#e9eff2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="100" font-size="23" font-weight="700" fill="#006b64" text-anchor="start">LCD   /   P2</text>
+<text x="1206" y="100" font-size="17" font-weight="500" fill="#536a7a" text-anchor="end">8 conductors · 3.3 V</text>
+<text x="645" y="136" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">P2</text>
+<text x="700" y="136" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">LCD</text>
+<text x="798" y="136" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">PAD</text>
+<text x="896" y="136" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">BOARD</text>
+<text x="1012" y="136" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">FUNCTION</text>
+<rect x="638" y="143" width="570" height="26" rx="0" fill="#f1f6f8"/>
+<text x="645" y="162" font-size="17" font-weight="400" fill="#ab2340" text-anchor="start">8</text>
+<text x="700" y="162" font-size="17" font-weight="700" fill="#ab2340" text-anchor="start">VCC</text>
+<text x="798" y="162" font-size="17" font-weight="400" fill="#ab2340" text-anchor="start">28</text>
+<text x="896" y="162" font-size="17" font-weight="700" fill="#ab2340" text-anchor="start">3V3 OUT</text>
+<text x="1012" y="162" font-size="17" font-weight="400" fill="#ab2340" text-anchor="start">Supply</text>
+<text x="645" y="189" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">7</text>
+<text x="700" y="189" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">GND</text>
+<text x="798" y="189" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">13</text>
+<text x="896" y="189" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GND</text>
+<text x="1012" y="189" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">Return</text>
+<rect x="638" y="197" width="570" height="26" rx="0" fill="#f1f6f8"/>
+<text x="645" y="216" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">6</text>
+<text x="700" y="216" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">DIN</text>
+<text x="798" y="216" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">15</text>
+<text x="896" y="216" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GP11</text>
+<text x="1012" y="216" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">SPI1 TX</text>
+<text x="645" y="243" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">5</text>
+<text x="700" y="243" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">CLK</text>
+<text x="798" y="243" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">14</text>
+<text x="896" y="243" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GP10</text>
+<text x="1012" y="243" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">SPI1 clock</text>
+<rect x="638" y="251" width="570" height="26" rx="0" fill="#f1f6f8"/>
+<text x="645" y="270" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">4</text>
+<text x="700" y="270" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">CS</text>
+<text x="798" y="270" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">12</text>
+<text x="896" y="270" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GP9</text>
+<text x="1012" y="270" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">Chip select</text>
+<text x="645" y="297" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">3</text>
+<text x="700" y="297" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">DC</text>
+<text x="798" y="297" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">11</text>
+<text x="896" y="297" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GP8</text>
+<text x="1012" y="297" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">Data / command</text>
+<rect x="638" y="305" width="570" height="26" rx="0" fill="#f1f6f8"/>
+<text x="645" y="324" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">2</text>
+<text x="700" y="324" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">RST</text>
+<text x="798" y="324" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">10</text>
+<text x="896" y="324" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GP7</text>
+<text x="1012" y="324" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">Reset</text>
+<text x="645" y="351" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">1</text>
+<text x="700" y="351" font-size="17" font-weight="700" fill="#006b64" text-anchor="start">BL</text>
+<text x="798" y="351" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">9</text>
+<text x="896" y="351" font-size="17" font-weight="700" fill="#142f43" text-anchor="start">GP6</text>
+<text x="1012" y="351" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">Backlight / PWM</text>
+<path d="M638 386H1209" fill="none" stroke="#e9eff2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="423" font-size="23" font-weight="700" fill="#924400" text-anchor="start">PEC11R-4220F-S0024</text>
+<text x="1206" y="423" font-size="17" font-weight="500" fill="#536a7a" text-anchor="end">4 conductors · solder side</text>
+<rect x="667" y="471" width="161" height="126" rx="10" fill="#e9eff2"/>
+<path d="M700 480H650V612H748V586" fill="none" stroke="#924400" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="700" cy="480" r="16" fill="#924400"/>
+<text x="700" y="486" font-size="17" font-weight="700" fill="white" text-anchor="middle">2</text>
+<circle cx="795" cy="480" r="16" fill="#924400"/>
+<text x="795" y="486" font-size="17" font-weight="700" fill="white" text-anchor="middle">1</text>
+<circle cx="700" cy="586" r="16" fill="#924400"/>
+<text x="700" y="592" font-size="17" font-weight="700" fill="white" text-anchor="middle">B</text>
+<circle cx="748" cy="586" r="16" fill="#924400"/>
+<text x="748" y="592" font-size="17" font-weight="700" fill="white" text-anchor="middle">C</text>
+<circle cx="795" cy="586" r="16" fill="#924400"/>
+<text x="795" y="592" font-size="17" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="748" y="531" font-size="15" font-weight="700" fill="#536a7a" text-anchor="middle">REAR</text>
+<text x="748" y="552" font-size="15" font-weight="400" fill="#536a7a" text-anchor="middle">Shaft away</text>
+<text x="870" y="495" font-size="17" font-weight="700" fill="#924400" text-anchor="start">1</text>
+<text x="945" y="495" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">17</text>
+<text x="1015" y="495" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">GP13</text>
+<text x="1110" y="495" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">Push</text>
+<text x="870" y="528" font-size="17" font-weight="700" fill="#924400" text-anchor="start">A</text>
+<text x="945" y="528" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">18</text>
+<text x="1015" y="528" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">GP14</text>
+<text x="1110" y="528" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">Filter A</text>
+<text x="870" y="561" font-size="17" font-weight="700" fill="#924400" text-anchor="start">B</text>
+<text x="945" y="561" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">19</text>
+<text x="1015" y="561" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">GP15</text>
+<text x="1110" y="561" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">Filter B</text>
+<text x="870" y="594" font-size="17" font-weight="700" fill="#924400" text-anchor="start">C + 2</text>
+<text x="945" y="594" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">20</text>
+<text x="1015" y="594" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">GND</text>
+<text x="1110" y="594" font-size="17" font-weight="500" fill="#142f43" text-anchor="start">Return</text>
+<text x="870" y="463" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">PIN</text>
+<text x="945" y="463" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">PAD</text>
+<text x="1015" y="463" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">BOARD</text>
+<text x="1110" y="463" font-size="14" font-weight="700" fill="#536a7a" text-anchor="start">USE</text>
+<text x="640" y="636" font-size="17" font-weight="400" fill="#142f43" text-anchor="start">Jumper C to 2 locally. Use the GP13 pull-up for the switch.</text>
+<path d="M638 658H1209" fill="none" stroke="#e9eff2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="694" font-size="22" font-weight="700" fill="#924400" text-anchor="start">A and B input filter</text>
+<text x="1206" y="694" font-size="16" font-weight="500" fill="#536a7a" text-anchor="end">Build twice · controller end</text>
+<text x="640" y="794" font-size="18" font-weight="600" fill="#142f43" text-anchor="start">A or B</text>
+<path d="M708 788H864l6 -8 10 16 10 -16 10 16 10 -16 10 16 6 -8H1100" fill="none" stroke="#142f43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M778 788v-13l-7 -4 14 -7 -14 -7 14 -7 -14 -7 7 -4v-11" fill="none" stroke="#142f43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M766 728H790" fill="none" stroke="#142f43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="778" y="720" font-size="15" font-weight="700" fill="#ab2340" text-anchor="middle">3V3</text>
+<text x="802" y="762" font-size="16" font-weight="400" fill="#142f43" text-anchor="start">10 kΩ</text>
+<circle cx="778" cy="788" r="4" fill="#142f43"/>
+<text x="896" y="764" font-size="16" font-weight="400" fill="#142f43" text-anchor="middle">10 kΩ</text>
+<circle cx="1000" cy="788" r="4" fill="#142f43"/>
+<path d="M1000 788V815M984 815H1016M984 824H1016M1000 824V844M984 844H1016M990 850H1010M995 856H1005" fill="none" stroke="#142f43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1026" y="826" font-size="16" font-weight="400" fill="#142f43" text-anchor="start">10 nF</text>
+<text x="1112" y="794" font-size="18" font-weight="600" fill="#142f43" text-anchor="start">GP14 / 15</text>
+<text x="640" y="883" font-size="17" font-weight="400" fill="#536a7a" text-anchor="start">Disable internal pulls on GP14 and GP15 with these filters.</text>
+</svg>
