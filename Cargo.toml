@@ -3,6 +3,9 @@ name = "qsys-controller"
 version = "0.1.0"
 edition = "2024"
 
+[features]
+qrc-test = ["dep:embedded-io-async", "dep:serde", "dep:serde-json-core"]
+
 [dependencies]
 cortex-m-rt = "0.7.7"
 defmt = { version = "1.2", features = ["encoding-rzcobs"] }
@@ -21,9 +24,12 @@ embassy-time = { version = "0.5.2", features = ["defmt-timestamp-uptime-ms"] }
 embassy-usb = "0.6.0"
 embedded-graphics = "0.8.2"
 embedded-hal-bus = { version = "0.3.0", features = ["async"] }
+embedded-io-async = { version = "0.7", optional = true }
 heapless = "0.9"
 incised-text = { version = "0.2.1", default-features = false }
 micromath = "2.2"
 rp-usb-reset = "0.0.2"
+serde = { version = "1", default-features = false, features = ["derive"], optional = true }
+serde-json-core = { version = "0.7", default-features = false, optional = true }
 smart-leds = "0.4.0"
 static_cell = "2.1.1"

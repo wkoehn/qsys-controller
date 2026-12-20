@@ -90,7 +90,7 @@ pub async fn start(
     seed: u64,
 ) -> Network {
     static BUFFERS: StaticCell<wiznet::State<4, 4>> = StaticCell::new();
-    // One socket for DHCP, one for the future Q-SYS TCP connection.
+    // One socket for DHCP, one for the optional Q-SYS TCP connection.
     static RESOURCES: StaticCell<StackResources<2>> = StaticCell::new();
 
     // Stable, locally administered unicast MAC from the RP2350's factory ID.

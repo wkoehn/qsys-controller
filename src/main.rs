@@ -3,6 +3,8 @@
 
 mod display;
 mod network;
+#[cfg(feature = "qrc-test")]
+mod qrc;
 mod status;
 mod ui;
 mod usb;
@@ -59,7 +61,11 @@ async fn main(spawner: Spawner) {
 
     spawner.spawn(status::led(p.PIO0, p.DMA_CH0, p.PIN_25, net).unwrap());
     match net {
-        Ok(stack) => spawner.spawn(network::log_changes(stack).unwrap()),
+        Ok(stack) => {
+            spawner.spawn(network::log_changes(stack).unwrap());
+            #[cfg(feature = "qrc-test")]
+            spawner.spawn(qrc::probe(stack).unwrap());
+        }
         Err(err) => defmt::error!("Network initialization failed: {}", err),
     }
 }

@@ -2,7 +2,8 @@
 
 Rust and Embassy firmware for the [Waveshare RP2350-POE-ETH](https://docs.waveshare.com/RP2350-POE-ETH).
 The first network milestone is a DHCPv4 lease and a successful ping.
-The firmware does not yet connect to a Q-SYS Core.
+The optional [Q-SYS Designer bench test](docs/qrc.md) reads gain and mute
+from an emulated design and logs changes over USB. The LCD still runs its demo.
 
 See the [display and encoder wiring plan](docs/wiring.md) for physical pad
 numbers, connector orientation and the encoder filter. The LCD test runs
@@ -118,7 +119,8 @@ board restarts, run `.\monitor.cmd COM4 $elf` to decode that build's messages.
 
 - `src/main.rs` assigns pins, DMA channels and interrupts and starts the tasks.
 - `src/network.rs` drives the W6300 in MACRAW mode. Embassy runs the IP stack
-  and DHCP. One socket slot is reserved for a future Q-SYS TCP client.
+  and DHCP. One socket slot is reserved for the Q-SYS TCP client.
+- `src/qrc.rs` runs the read-only Designer test with the `qrc-test` feature.
 - `src/usb.rs` queues `defmt` frames, sends them over CDC serial and preserves the
   picotool reset interface.
 - `src/status.rs` shows network state on the onboard WS2812.
